@@ -8,7 +8,7 @@ bytes. Standard library only.
 
 import os
 
-LINE = "I spent my last 1% taking your bank password with me."
+LINE = "I spent my last 1% taking your bank password."
 
 
 def main():
